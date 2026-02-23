@@ -1,0 +1,44 @@
+﻿node.exe : npm warn 
+deprecated node-dome
+xception@1.0.0: Use 
+your platform's 
+native DOMException 
+instead
+At line:1 char:1
++ & "C:\Program File
+s\nodejs/node.exe" 
+"C:\Program Files\no
+dejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo  
+            : NotS  
+  pecified: (npm    
+ warn deprec...c    
+eption instead:    
+String) [], Rem    
+oteException
+    + FullyQualifie 
+   dErrorId : Nati  
+  veCommandError
+ 
+npm warn deprecated 
+multer@1.4.5-lts.2: 
+Multer 1.x is 
+impacted by a 
+number of 
+vulnerabilities, 
+which have been 
+patched in 2.x. You 
+should upgrade to 
+the latest 2.x 
+version.
+
+added 148 packages, and audited 149 packages in 1m
+
+22 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
