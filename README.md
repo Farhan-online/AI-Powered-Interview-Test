@@ -1,10 +1,10 @@
-# 🎯 AI Interview Preparation System
+#  AI Interview Preparation System
 
 A full-stack, AI-powered interview preparation platform built with the **MERN stack** + **OpenAI**. Upload your resume, paste a job description, and get tailored interview questions with real-time AI feedback on your answers.
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Secure Authentication** — JWT-based signup/login with bcrypt password hashing
 - **Resume Upload** — PDF upload with text extraction (pdf-parse)
@@ -16,7 +16,7 @@ A full-stack, AI-powered interview preparation platform built with the **MERN st
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Layer      | Technology                                   |
 | ---------- | -------------------------------------------- |
@@ -59,7 +59,7 @@ project/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -97,7 +97,7 @@ The app opens at `http://localhost:5173`.
 
 ---
 
-## 🔐 Environment Variables
+##  Environment Variables
 
 ### Server (`server/.env`)
 
@@ -116,7 +116,7 @@ The app opens at `http://localhost:5173`.
 
 ---
 
-## 📡 API Endpoints
+##  API Endpoints
 
 ### Auth
 | Method | Endpoint            | Description       |
@@ -136,7 +136,7 @@ The app opens at `http://localhost:5173`.
 
 ---
 
-## ☁️ Deployment
+##  Deployment
 
 ### Frontend → Vercel
 
@@ -154,6 +154,6 @@ The app opens at `http://localhost:5173`.
 
 ---
 
-## 📄 License
+##  License
 
 MIT © 2026
